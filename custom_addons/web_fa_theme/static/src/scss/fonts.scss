@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('/web_fa_theme/static/src/fonts/IRANSansXFaNum-Regular.woff2') format('woff2');
+}
+
+:root {
+    --o-font-family: 'IRANSansXFaNum', sans-serif;
+}
